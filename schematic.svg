@@ -1,39 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="800" viewBox="0 0 1100 800">
 <rect width="1100" height="800" fill="white"/>
-<text x="40" y="45" font-family="sans-serif" font-size="26" font-weight="bold">Deskoo — wiring schematic (prepare-only)</text>
-<text x="40" y="72" font-family="sans-serif" font-size="15">Evidence: Keychain-Robot.ino header/defines. Dashed = NOT STATED in repo, Sir must confirm. Readable export; KiCad source pending - see KICAD.md.</text>
+<text x="40" y="45" font-family="sans-serif" font-size="26" font-weight="bold">Deskoo — wiring schematic (documentation)</text>
+<text x="40" y="72" font-family="sans-serif" font-size="15">Wiring: Keychain-Robot.ino header/defines. Dashed = not specified in repo, check before building. </text>
 <rect x="40" y="120" width="300" height="480" fill="#eef4ff" stroke="black" stroke-width="2"/>
 <text x="60" y="155" font-family="sans-serif" font-size="19" font-weight="bold">ESP32 / ESP32-C3 board</text>
-<text x="60" y="180" font-family="sans-serif" font-size="14">Exact board: NOT STATED (Sir TBC)</text>
+<text x="60" y="180" font-family="sans-serif" font-size="14">Exact board: not specified (check variant)</text>
 <rect x="40" y="640" width="300" height="90" fill="#fff4e0" stroke="black" stroke-dasharray="7 5"/>
-<text x="55" y="668" font-family="sans-serif" font-size="15" font-weight="bold">POWER SOURCE: NOT STATED</text>
+<text x="55" y="668" font-family="sans-serif" font-size="15" font-weight="bold">POWER SOURCE: not specified</text>
 <text x="55" y="692" font-family="sans-serif" font-size="13">USB / battery / charger / switch?</text>
-<text x="55" y="712" font-family="sans-serif" font-size="13">Sir confirm before building.</text>
+<text x="55" y="712" font-family="sans-serif" font-size="13">confirm before building.</text>
 <line x1="190" y1="640" x2="190" y2="600" stroke="black" stroke-dasharray="6 4" stroke-width="2"/>
-<text x="60" y="245" font-family="sans-serif" font-size="16" font-weight="bold">GPIO8  SDA</text>
+<text x="60" y="245" font-family="sans-serif" font-size="16" font-weight="bold">GPIO8 SDA</text>
 <line x1="340" y1="240" x2="560" y2="240" stroke="black" stroke-width="2"/>
 <rect x="560" y="202" width="430" height="76" fill="white" stroke="black" stroke-width="2"/>
 <text x="580" y="232" font-family="sans-serif" font-size="17" font-weight="bold">SH1106 OLED 128x64</text>
 <text x="580" y="258" font-family="sans-serif" font-size="14">I2C addr 0x3C, reset=-1</text>
-<text x="60" y="325" font-family="sans-serif" font-size="16" font-weight="bold">GPIO9  SCL</text>
+<text x="60" y="325" font-family="sans-serif" font-size="16" font-weight="bold">GPIO9 SCL</text>
 <line x1="340" y1="320" x2="560" y2="320" stroke="black" stroke-width="2"/>
 <rect x="560" y="282" width="430" height="76" fill="white" stroke="black" stroke-width="2"/>
 <text x="580" y="312" font-family="sans-serif" font-size="17" font-weight="bold">(same OLED module)</text>
-<text x="580" y="338" font-family="sans-serif" font-size="14">400 kHz; size/colour/pin order TBC</text>
+<text x="580" y="338" font-family="sans-serif" font-size="14">400 kHz; size/colour/pin order check variant</text>
 <text x="60" y="435" font-family="sans-serif" font-size="16" font-weight="bold">GPIO21 TOUCH</text>
 <line x1="340" y1="430" x2="560" y2="430" stroke="black" stroke-width="2"/>
 <rect x="560" y="392" width="430" height="76" fill="white" stroke="black" stroke-width="2"/>
 <text x="580" y="422" font-family="sans-serif" font-size="17" font-weight="bold">Touch device (TTP223?)</text>
-<text x="580" y="448" font-family="sans-serif" font-size="14">Active-HIGH as configured; exact device TBC</text>
-<text x="60" y="535" font-family="sans-serif" font-size="16" font-weight="bold">GPIO5  BUZZER</text>
+<text x="580" y="448" font-family="sans-serif" font-size="14">Active-HIGH as configured; exact device check variant</text>
+<text x="60" y="535" font-family="sans-serif" font-size="16" font-weight="bold">GPIO5 BUZZER</text>
 <line x1="340" y1="530" x2="560" y2="530" stroke="black" stroke-width="2"/>
 <rect x="560" y="492" width="430" height="76" fill="white" stroke="black" stroke-width="2"/>
 <text x="580" y="522" font-family="sans-serif" font-size="17" font-weight="bold">Active buzzer</text>
-<text x="580" y="548" font-family="sans-serif" font-size="14">BUZZER_ON=HIGH; form/voltage/driver TBC</text>
+<text x="580" y="548" font-family="sans-serif" font-size="14">BUZZER_ON=HIGH; form/voltage/driver check variant</text>
 <line x1="775" y1="278" x2="775" y2="282" stroke="black"/>
 <rect x="560" y="640" width="430" height="90" fill="#f2f2f2" stroke="black" stroke-dasharray="7 5"/>
-<text x="580" y="668" font-family="sans-serif" font-size="15" font-weight="bold">Module VCC / GND: NOT STATED in .ino</text>
+<text x="580" y="668" font-family="sans-serif" font-size="15" font-weight="bold">Module VCC / GND: not specified in.ino</text>
 <text x="580" y="692" font-family="sans-serif" font-size="13">OLED + touch + buzzer supply pins/voltages</text>
-<text x="580" y="712" font-family="sans-serif" font-size="13">and common GND return: Sir confirm, then wire.</text>
-<text x="40" y="765" font-family="sans-serif" font-size="14">Printed case: 7 root STLs (CAD/STL). STEP + native CAD source missing = Sir-only. eye.zip source: Sir confirmation required.</text>
+<text x="580" y="712" font-family="sans-serif" font-size="13">and common GND return: confirm, then wire.</text>
+<text x="40" y="765" font-family="sans-serif" font-size="14">Printed case: 7 root STLs (CAD/STL). STEP and native CAD source are not included. eye.zip source: check source.</text>
 </svg>
