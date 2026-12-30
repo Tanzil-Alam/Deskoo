@@ -35,5 +35,5 @@
 <text x="580" y="668" font-family="sans-serif" font-size="15" font-weight="bold">Module VCC / GND: not specified in.ino</text>
 <text x="580" y="692" font-family="sans-serif" font-size="13">OLED + touch + buzzer supply pins/voltages</text>
 <text x="580" y="712" font-family="sans-serif" font-size="13">and common GND return: confirm, then wire.</text>
-<text x="40" y="765" font-family="sans-serif" font-size="14">Printed case: 7 root STLs (CAD/STL). STEP and native CAD source are not included. eye.zip source: check source.</text>
+<text x="40" y="765" font-family="sans-serif" font-size="14">Printed case: 7 STLs in CAD/STL.</text>
 </svg>
